@@ -26,10 +26,3 @@
 |---|---|
 | **AI Mock Interview Evaluator** | Multimodal system that scores confidence and emotion from speech, text, face and voice (82+ features, XGBoost, 5-fold CV) |
 | **Plant Disease Detection** | CNN that classifies potato leaf diseases, with Albumentations augmentation |
-
-### 📊 GitHub stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=chandanap2&show_icons=true&hide_border=true&theme=tokyonight" alt="Chandana’s GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandanap2&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-</p>
